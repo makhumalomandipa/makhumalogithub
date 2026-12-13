@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mandipa Makhumalo | Executive Virtual Assistant</title>
+<style>
+:root {
+  --navy: #172b45;
+  --gold: #b99a65;
+  --cream: #f8f6f1;
+  --white: #ffffff;
+  --text: #344054;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: var(--cream);
+}
+nav {
+  background: var(--navy);
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { color: white; font-weight: bold; font-size: 19px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 13px;
+}
+nav a:hover { color: var(--gold); }
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 100px 10%;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+}
+.hero-content { max-width: 780px; }
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+h1 { font-size: clamp(38px, 6vw, 65px); line-height: 1.15; margin: 20px 0; }
+.hero p { max-width: 650px; color: #e0e5ec; font-size: 17px; }
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 13px 25px;
+  text-decoration: none;
+  margin-top: 25px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+section { padding: 75px 10%; }
+.section-title {
+  color: var(--navy);
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+.line {
+  width: 55px;
+  height: 3px;
+  background: var(--gold);
+  margin-bottom: 30px;
+}
+.intro { max-width: 850px; font-size: 16px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+.card {
+  background: white;
+  padding: 27px;
+  border-radius: 6px;
+  border: 1px solid #e8e4dc;
+}
+.card h3 { color: var(--navy); margin-bottom: 12px; }
+.card p { font-size: 14px; }
+.card .number { color: var(--gold); font-size: 13px; font-weight: bold; }
+.dark-section { background: var(--navy); color: white; }
+.dark-section .section-title { color: white; }
+.dark-section .card { background: #203954; border: none; }
+.dark-section .card h3 { color: white; }
+.dark-section .card p { color: #e0e5ec; }
+.tag {
+  display: inline-block;
+  background: white;
+  border: 1px solid #e4dfd5;
+  color: var(--navy);
+  padding: 8px 13px;
+  margin: 5px;
+  border-radius: 3px;
+  font-size: 13px;
+}
+.experience { border-left: 2px solid var(--gold); padding: 5px 0 25px 25px; margin-top: 20px; }
+.experience h3 { color: var(--navy); }
+.experience small { color: #8a7654; }
+footer {
+  background: #101f33;
+  color: white;
+  padding: 35px 10%;
+  text-align: center;
+}
+footer p { font-size: 13px; color: #d5dce5; }
+@media(max-width:700px) {
+  nav { justify-content: center; }
+  nav a { margin: 5px 8px; }
+  .hero { padding: 70px 8%; }
+  section { padding: 55px 8%; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">MANDIPA MAKHUMALO</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#services">Expertise</a>
+    <a href="#projects">Portfolio</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Executive Support | Operations | Project Coordination</div>
+    <h1>Creating Space for Executives to Focus on What Matters.</h1>
+    <p>
+      I am an Executive Virtual Assistant with 5+ years of experience
+      helping CEOs, business owners and senior executives manage
+      priorities, streamline operations and stay organised.
+    </p>
+    <a href="#projects" class="btn">Explore My Portfolio</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="line"></div>
+  <div class="intro">
+    <p>
+      I am a detail-oriented Executive Virtual Assistant with experience
+      providing executive, administrative and operational support to
+      business owners, entrepreneurs and senior executives.
+    </p>
+    <br>
+    <p>
+      My expertise includes calendar and email management, travel
+      coordination, project management, CRM administration, workflow
+      automation, invoicing and operational documentation.
+    </p>
+    <br>
+    <p>
+      I am proactive, reliable and comfortable working independently
+      in remote environments. I take pride in anticipating needs,
+      protecting executive time and ensuring that important tasks
+      and deadlines do not fall through the cracks.
+    </p>
+  </div>
+</section>
+
+<section id="services" class="dark-section">
+  <h2 class="section-title">Areas of Expertise</h2>
+  <div class="line"></div>
+  <div class="grid">
+    <div class="card">
+      <h3>Executive Assistance</h3>
+      <p>Calendar management, inbox organisation, scheduling,
+      travel arrangements, meetings and personal assistance.</p>
+    </div>
+    <div class="card">
+      <h3>Project Coordination</h3>
+      <p>Task management, deadline monitoring, project tracking,
+      team coordination and progress reporting.</p>
+    </div>
+    <div class="card">
+      <h3>Business Operations</h3>
+      <p>Administrative systems, SOP development, document
+      management, invoicing and contractor coordination.</p>
+    </div>
+    <div class="card">
+      <h3>CRM & Automation</h3>
+      <p>Lead management, client onboarding, follow-up systems,
+      database management and workflow automation.</p>
+    </div>
+    <div class="card">
+      <h3>Finance Administration</h3>
+      <p>Expense tracking, invoice administration, light bookkeeping
+      and contractor payment coordination.</p>
+    </div>
+    <div class="card">
+      <h3>Communication</h3>
+      <p>Stakeholder correspondence, client communication,
+      meeting preparation and professional reporting.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Portfolio & Work Samples</h2>
+  <div class="line"></div>
+  <p>Selected practical demonstrations of my executive and operational support capabilities. Sample projects use fictional information.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="number">PROJECT 01</div>
+      <h3>Executive Calendar Management</h3>
+      <p>A sample executive scheduling system demonstrating meeting
+      coordination, daily priorities and time management.</p>
+    </div>
+    <div class="card">
+      <div class="number">PROJECT 02</div>
+      <h3>Project Management Dashboard</h3>
+      <p>A project tracking demonstration showing task assignments,
+      deadlines, responsibilities and progress monitoring.</p>
+    </div>
+    <div class="card">
+      <div class="number">PROJECT 03</div>
+      <h3>CRM & Client Follow-up</h3>
+      <p>A sample client management workflow covering lead tracking,
+      communication records and follow-up schedules.</p>
+    </div>
+    <div class="card">
+      <div class="number">PROJECT 04</div>
+      <h3>Standard Operating Procedures</h3>
+      <p>A practical SOP manual outlining administrative processes,
+      onboarding and recurring business workflows.</p>
+    </div>
+    <div class="card">
+      <div class="number">PROJECT 05</div>
+      <h3>Executive Travel Planning</h3>
+      <p>A sample travel itinerary with accommodation, transportation,
+      meetings and travel logistics.</p>
+    </div>
+    <div class="card">
+      <div class="number">PROJECT 06</div>
+      <h3>Finance Administration</h3>
+      <p>An expense tracker and invoice register demonstrating
+      financial administration and record keeping.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="section-title">Professional Experience</h2>
+  <div class="line"></div>
+
+  <div class="experience">
+    <h3>Freelance Executive Virtual Assistant</h3>
+    <small>Fiverr | Remote | August 2023 – 2026</small>
+    <p>Executive administration, project coordination, CRM management,
+    workflow automation, financial administration and business operations.</p>
+  </div>
+
+  <div class="experience">
+    <h3>Professional Legal Assistant</h3>
+    <small>Kiggundu Attorneys | May 2022 – August 2026</small>
+    <p>Executive and legal administration, calendar management,
+    client communication, document preparation and matter coordination.</p>
+  </div>
+
+  <div class="experience">
+    <h3>Legal Assistant</h3>
+    <small>Senamela Sekga Attorneys | September 2021 – March 2022</small>
+    <p>Legal documentation, research, conveyancing support
+    and administrative coordination.</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Tools & Technology</h2>
+  <div class="line"></div>
+  <p>Platforms and tools I have experience working with:</p>
+  <div style="margin-top:20px">
+    <span class="tag">Asana</span>
+    <span class="tag">ClickUp</span>
+    <span class="tag">Monday.com</span>
+    <span class="tag">Basecamp</span>
+    <span class="tag">Trello</span>
+    <span class="tag">Notion</span>
+    <span class="tag">HubSpot</span>
+    <span class="tag">Dubsado</span>
+    <span class="tag">GoHighLevel</span>
+    <span class="tag">ActiveCampaign</span>
+    <span class="tag">Zapier</span>
+    <span class="tag">QuickBooks</span>
+    <span class="tag">Wise</span>
+    <span class="tag">Google Workspace</span>
+    <span class="tag">Microsoft 365</span>
+    <span class="tag">ChatGPT</span>
+    <span class="tag">Claude AI</span>
+    <span class="tag">Fathom AI</span>
+    <span class="tag">Canva</span>
+    <span class="tag">Loom</span>
+  </div>
+</section>
+
+<section id="contact" class="dark-section">
+  <h2 class="section-title">Let's Work Together</h2>
+  <div class="line"></div>
+  <p>
+    I am interested in opportunities to support business owners,
+    CEOs and senior executives through reliable remote executive
+    assistance and operational coordination.
+  </p>
+  <p style="margin-top:15px">
+    Connect with me professionally on LinkedIn.
+  </p>
+  <a class="btn"
+     href="https://www.linkedin.com/in/mandipamakhumalo/"
+     target="_blank">Visit My LinkedIn</a>
+</section>
+
+<footer>
+  <p>© 2026 Mandipa Makhumalo | Executive Virtual Assistant</p>
+  <p>Executive Support • Project Coordination • Business Operations</p>
+</footer>
+
+</body>
+</html>
